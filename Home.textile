@@ -1,4 +1,5 @@
 Welcome to the veebirakendus wiki!
-Meeskond:
-Projekt:
-Praktikumid
+Meeskond: Anne-Mai Ilumäe, Olari Nõu, Reti Lõhmus
+Projekt: E-valimised
+Praktikumid:
+* Praktikum 1
