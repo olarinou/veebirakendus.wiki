@@ -1,5 +1,6 @@
 Welcome to the veebirakendus wiki!
 Meeskond: Anne-Mai Ilumäe, Olari Nõu, Reti Lõhmus
 Projekt: E-valimised
+Lehekülg : "http://veebivalimised.cloudapp.net/":http://veebivalimised.cloudapp.net/
 Praktikumid:
 * Praktikum 1
