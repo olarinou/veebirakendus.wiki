@@ -1,2 +1,0 @@
-Tehnoloogiad: Azure pilvelahendus, WAMP. Koodi kirjutjame PHP, HTML, CSS, Javascript, SQL
-Tööülesannete jaotus on issuede all.
