@@ -1,0 +1,5 @@
+Tehnoloogiad: Laravel, Git, Azure, WAMP, MAMP, LAMP
+Kodeerimiskeeled: HTML, CSS, PHP, javascript, SQL
+Otsest juhti meil ei ole, otsutame demokraatia teel ja kõik soovivad ainega tegeleda ja võrdselt panustada. Kõigil on kursuse alguses ja keskel rohkem aega, kui lõpus, seega soovime kõik nõutu võimalikult vara ära teha. Arendamiseks kasutame tänapäeva võimalusi ja iganädalaselt kokku ei saa, aga kui tekib probleeme, siis leiame ühised ajad, et kokku saada ja probleemile lahendused leida.
+"Issues":https://github.com/olarinou/veebirakendus/issues
+"Ajakava":https://docs.google.com/spreadsheets/d/1455RQyl30wGSTapRuoSeVHuo_jo_R6WIhvgVsAHGN6w/edit#gid=0
