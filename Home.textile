@@ -7,4 +7,4 @@ Praktikumid:
 * Praktikum 1
 
 Etapid:
-* Etapp: Tehtud kandidaatide kuvamine andmebaasist ja kandidaatide lisamine andmebaasi.
+* Etapp 3: Tehtud kandidaatide kuvamine andmebaasist ja kandidaatide lisamine andmebaasi.
