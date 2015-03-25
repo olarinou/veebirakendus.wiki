@@ -5,3 +5,6 @@ Lehekülg : "http://veebivalimised.cloudapp.net/":http://veebivalimised.cloudapp
 Projektiplaan : "https://github.com/olarinou/veebirakendus/wiki/Projektiplaan":Projektiplaan 
 Praktikumid:
 * Praktikum 1
+
+Etapid:
+* Etapp: Tehtud kandidaatide kuvamine andmebaasist ja kandidaatide lisamine andmebaasi.
