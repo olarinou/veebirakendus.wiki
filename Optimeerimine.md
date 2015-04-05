@@ -34,4 +34,3 @@ Passed:
 
 Not passed:
 * Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Leverage browser caching
