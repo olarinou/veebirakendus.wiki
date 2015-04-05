@@ -17,33 +17,33 @@ Mitte rakendatud inline css'i, PageSpeed leiab, et meie eraldi olev stiilieeskir
 
 *Optimeerimine enne muudatusi:*
 Passed:
-*Avoid landing page redirects
-*Enable compression
-*Minify CSS
-*Minify HTML
-*Minify JavaScript
-*Optimize images
-*Prioritize visible content
-*Reduce server response time
+* Avoid landing page redirects
+* Enable compression
+* Minify CSS
+* Minify HTML
+* Minify JavaScript
+* Optimize images
+* Prioritize visible content
+* Reduce server response time
 
 Not passed:
-*Eliminate render-blocking JavaScript and CSS in above-the-fold content
-*Leverage browser caching
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content
+* Leverage browser caching
 
 ***
 
 *Optimeerimine pärast muudatusi:*
 Passed:
-*Avoid landing page redirects
-*Enable compression
-*Leverage browser caching
-*Minify CSS
-*Minify HTML
-*Minify JavaScript
-*Optimize images
-*Prioritize visible content
-*Reduce server response time
+* Avoid landing page redirects
+* Enable compression
+* Leverage browser caching
+* Minify CSS
+* Minify HTML
+* Minify JavaScript
+* Optimize images
+* Prioritize visible content
+* Reduce server response time
 
 Not passed:
-*Eliminate render-blocking JavaScript and CSS in above-the-fold content
-*Leverage browser caching
+* Eliminate render-blocking JavaScript and CSS in above-the-fold content
+* Leverage browser caching
