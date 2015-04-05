@@ -8,7 +8,7 @@ Praktikumid:
 
 Etapid:
 * Etapp 3: Tehtud kandidaatide kuvamine andmebaasist ja kandidaatide lisamine andmebaasi.
-* Etapp 4: Tehtud ↴
+* Etapp 4: Tehtud ↓
 ** Log in
 ** FB autentimine
 ** Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu)
