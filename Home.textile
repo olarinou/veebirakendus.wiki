@@ -8,41 +8,4 @@ Praktikumid:
 
 Etapid:
 * Etapp 3: Tehtud kandidaatide kuvamine andmebaasist ja kandidaatide lisamine andmebaasi.
-* Etapp 4: Tehtud Log in, FB autentimine, Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu), Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati), Andmete salvestamine andmebaasi(kandidaadi lisamine), Andmebaasi andmete esitamine (sh. JOIN lause: tulemuste jälgimise all joinitud 2 tabelit), Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele(Kandidaadi lisamine), AJAX kasutamine(menüüs link AJAX. Võimalus paari erineva kandidaadi vahel valida ja nende infot taelis kuvada. Kasutatud sai javascripti, sest edastatavate andmete maht on väike, edastatavate andmete struktuur on lihtne, päringu tulemusel muudate väga väikest osa veebilehe dokumendi objektmudelist.), Päringute arvu ja mahu piiramine(Võtsime soovitused arvesse ja viisime vastavad muudatused sisse).
-+
-Optimeerimine:
-** Rakendatud Google PageSpeedis välja toodud leverage browser caching'ut, kuigi meie veebirakendus ei oma väga palju kraami, nii et selle headus pole tugevalt tunda, on ikkagi tore näha paremat skoori PageSpeedis :,) 
-** Mitte rakendatud inline css'i, PageSpeed leiab, et meie eraldi olev stiilieeskiri on pudelikaelaks lehe kuvamise kiiruses, millisekundites kindlasti ongi, kuid enese tervise säilitamiseks stiili laiali pilduma iga lehe nurka ja äärde küll ei hakka, kaoks võimalus välimusele kooditervislikke muudatusi teha, hüvasti te millisekundid :( Mainimata et selline praktika kaotaks meile punkte
-
-*Optimeerimine enne muudatusi:*
-Passed:
-* Avoid landing page redirects
-* Enable compression
-* Minify CSS
-* Minify HTML
-* Minify JavaScript
-* Optimize images
-* Prioritize visible content
-* Reduce server response time
-
-Not passed:
-* Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Leverage browser caching
-
-***
-
-*Optimeerimine pärast muudatusi:*
-Passed:
-* Avoid landing page redirects
-* Enable compression
-* Leverage browser caching
-* Minify CSS
-* Minify HTML
-* Minify JavaScript
-* Optimize images
-* Prioritize visible content
-* Reduce server response time
-
-Not passed:
-* Eliminate render-blocking JavaScript and CSS in above-the-fold content
-* Leverage browser caching
+* Etapp 4: Tehtud Log in, FB autentimine, Autoriseerimine (st. ainult meldinutele kättesaadav funktsionaalsus ja sisu), Meldimise (i.k. log in) järel näidatakse lehte, millele kasutaja soovis minna (st. millele viidati), Andmete salvestamine andmebaasi(kandidaadi lisamine), Andmebaasi andmete esitamine (sh. JOIN lause: tulemuste jälgimise all joinitud 2 tabelit), Javascript-ga lehel muudatuste tegemine vastusena kasutaja tegevustele(Kandidaadi lisamine), AJAX kasutamine(menüüs link AJAX. Võimalus paari erineva kandidaadi vahel valida ja nende infot taelis kuvada. Kasutatud sai javascripti, sest edastatavate andmete maht on väike, edastatavate andmete struktuur on lihtne, päringu tulemusel muudate väga väikest osa veebilehe dokumendi objektmudelist.), Päringute arvu ja mahu piiramine(Võtsime soovitused arvesse ja viisime vastavad muudatused sisse), "optimeerimine":https://github.com/olarinou/veebirakendus/wiki/Optimeerimine
