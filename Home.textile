@@ -19,3 +19,4 @@ Etapid:
 ** AJAX kasutamine(menüüs link AJAX. Võimalus paari erineva kandidaadi vahel valida ja nende infot taelis kuvada. Kasutatud sai javascripti, sest edastatavate andmete maht on väike, edastatavate andmete struktuur on lihtne, päringu tulemusel muudate väga väikest osa veebilehe dokumendi objektmudelist.)
 ** Päringute arvu ja mahu piiramine(Võtsime soovitused arvesse ja viisime vastavad muudatused sisse)
 ** "Optimeerimine":https://github.com/olarinou/veebirakendus/wiki/Optimeerimine
+* Etapp 5: Kujundus, sisu ja loogika on eraldatud
