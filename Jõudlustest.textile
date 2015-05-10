@@ -1,6 +1,6 @@
 Testid sai läbi viidud vastavalt juhendile.
 
-Kõik testid läbis leht, mis oli väga positiivne. Samuti oli hea, et load time oli ühtlane.
+Kõik testid läbis leht, mis oli väga positiivne. Samuti oli hea, et load time oli ühtlane. Kindlasti oleks võimalik load time vähendada ja lõpptootes seda ka plaanime teha.
 !http://www.upload.ee/image/4717427/.net.PNG!
 !http://www.upload.ee/image/4717428/.net2.PNG!
 !http://www.upload.ee/image/4717429/.net3.PNG!
