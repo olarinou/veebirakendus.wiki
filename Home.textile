@@ -20,3 +20,4 @@ Etapid:
 ** Päringute arvu ja mahu piiramine(Võtsime soovitused arvesse ja viisime vastavad muudatused sisse)
 ** "Optimeerimine":https://github.com/olarinou/veebirakendus/wiki/Optimeerimine
 * Etapp 5: Kujundus, sisu ja loogika on eraldatud
+* Etapp 5: Data Push, Agregeeritud andmed, jõudlustestid
