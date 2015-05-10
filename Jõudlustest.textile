@@ -1,1 +1,7 @@
-d
+Testid sai läbi viidud vastavalt juhendile.
+
+Kõik testid läbis leht, mis oli väga positiivne. Samuti oli hea, et load time oli ühtlane.
+!http://www.upload.ee/image/4717427/.net.PNG!
+!http://www.upload.ee/image/4717428/.net2.PNG!
+!http://www.upload.ee/image/4717429/.net3.PNG!
+<img src="http://www.upload.ee/image/4717429/.net3.PNG" border="0" alt=".net3.PNG" />
