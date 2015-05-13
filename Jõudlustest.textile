@@ -1,4 +1,6 @@
-Testid sai läbi viidud vastavalt juhendile.
+Testid sai läbi viidud vastavalt juhendile. Kasutasime app.loadimpact.com rakendust, 20 samaaegset kasutajat, kes teostavad iga 10 sekundi tagant mõne seisundit mittemuutva operatsiooni ja kestvus 5 minutit.
+
+Legend: roheline joon - kasutajate arv, sinine joon - reageerimisaeg
 
 Kõik testid läbis leht, mis oli väga positiivne. Samuti oli hea, et load time oli ühtlane. Kindlasti oleks võimalik load time vähendada ja lõpptootes seda ka plaanime teha.
 !http://www.upload.ee/image/4717427/.net.PNG!
