@@ -20,4 +20,4 @@ Etapid:
 ** Päringute arvu ja mahu piiramine(Võtsime soovitused arvesse ja viisime vastavad muudatused sisse)
 ** "Optimeerimine":https://github.com/olarinou/veebirakendus/wiki/Optimeerimine
 * Etapp 5: Kujundus, sisu ja loogika on eraldatud
-* Etapp 6: Data Push, Agregeeritud andmed, "jõudlustestid":https://github.com/olarinou/veebirakendus/wiki/J%C3%B5udlustest, "automaattestid":https://github.com/olarinou/veebirakendus/tree/master/tests
+* Etapp 6: Data Push(tulemuste jälgimine), Agregeeritud andmed(statistika), "jõudlustestid":https://github.com/olarinou/veebirakendus/wiki/J%C3%B5udlustest, "automaattestid":https://github.com/olarinou/veebirakendus/tree/master/tests
